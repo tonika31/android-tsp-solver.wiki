@@ -15,7 +15,9 @@ Welcome to the **TSP Solver Android App**! This project provides an intuitive mo
 ---
 
 ## 📱 Screenshots
+<img width="418" height="941" alt="Screenshot 2025-08-30 141208" src="https://github.com/user-attachments/assets/c4545983-2f58-4ea9-91c8-59e7e47b18e2" />
 <img width="420" height="944" alt="Screenshot 2025-08-30 141032" src="https://github.com/user-attachments/assets/0c2ce425-3fad-43ac-a90a-39d4242f15dc" />
+<img width="418" height="938" alt="Screenshot 2025-08-30 141131" src="https://github.com/user-attachments/assets/f55536e4-01dc-4730-8ab7-7b04c9a0f177" />
 
 ---
 
