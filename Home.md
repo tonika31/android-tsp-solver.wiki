@@ -22,9 +22,9 @@ Welcome to the **TSP Solver Android App**! This project provides an intuitive mo
 
 ##  🧠 Algorithm
 The app uses a brute-force backtracking approach to solve the TSP:
-• 	Recursively explore all permutations of city visits
-• 	Track the shortest valid tour
-• 	Return the optimal path and its total distance
+- 	Recursively explore all permutations of city visits
+- 	Track the shortest valid tour
+- 	Return the optimal path and its total distance
 
 
 ## 📤 Exporting Results
