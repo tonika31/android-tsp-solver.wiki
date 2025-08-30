@@ -19,7 +19,14 @@ Welcome to the **TSP Solver Android App**! This project provides an intuitive mo
 <img width="418" height="938" alt="Screenshot 2025-08-30 141131" src="https://github.com/user-attachments/assets/f55536e4-01dc-4730-8ab7-7b04c9a0f177" />
 <img width="418" height="941" alt="Screenshot 2025-08-30 141208" src="https://github.com/user-attachments/assets/c4545983-2f58-4ea9-91c8-59e7e47b18e2" />
 ---
+🧠 Algorithm
+The app uses a brute-force backtracking approach to solve the TSP:
+• 	Recursively explore all permutations of city visits
+• 	Track the shortest valid tour
+• 	Return the optimal path and its total distance
 
+📤 Exporting Results
+Results are saved to a file named  in the app’s private external storage directory
 ## 🛠 Installation
 
 1. Clone the repository:
